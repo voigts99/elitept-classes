@@ -6,7 +6,7 @@
 const CFG = {
   SITE_NAME: 'Elite PT Group Fitness',
   PAGE_URL: 'https://voigts99.github.io/elitept-classes/',               // your GitHub Pages URL, e.g. https://you.github.io/elitept-classes/
-  NOTIFY_EMAIL: '',             // optional: get an email for every new booking (blank = off)
+  NOTIFY_EMAIL: 'rose.voigtsberger@gmail.com', // gets an email for every new booking (blank = off)
   DAYS_AHEAD: 14,
   ADDRESS: '729 Mapleton Ave, Middletown, DE 19709',
   PHONE: '302-449-1417',
@@ -25,7 +25,7 @@ function setup() {
   if (sched.getLastRow() < 2) {
     sched.getRange('C:C').setNumberFormat('@');
     sched.getRange('G:G').setNumberFormat('@');
-    const fit = 'Fun, circuit-style workout with dumbbells, kettlebells, bodyweight and cardio. Changes every week. All levels, modifications for every movement.';
+    const fit = 'Fun, rotating workout with dumbbells, kettlebells, bodyweight and cardio. Changes every week. All levels, modifications for every movement.';
     sched.getRange(2, 1, 4, SCHEDULE_HEADERS.length).setValues([
       ['Group Fitness', 'Tue, Thu', '6:30 PM', '', 10, 'Y', '', fit],
       ['Group Fitness', 'Sat', '8:00 AM', '', 10, 'Y', '', fit],
